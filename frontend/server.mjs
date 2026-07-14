@@ -425,7 +425,7 @@ createServer(async (request, response) => {
     response.writeHead(404);
     response.end("Not found");
   }
-}).listen(port, "127.0.0.1", () => {
+}).listen(port, "0.0.0.0", () => {
   const apiBase = env.OPENAI_API_BASE || "(not set)";
   const defaultModel = env.MATH_AGENT_DEFAULT_MODEL || "(not set)";
   const ragEnabled = env.MATH_AGENT_RAG_ENABLED === "1" ? "on" : "off";
